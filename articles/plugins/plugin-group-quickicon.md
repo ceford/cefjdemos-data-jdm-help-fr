@@ -9,7 +9,7 @@
 
 ## Description du Groupe
 
-Les icônes rapides apparaissent dans les panneaux du tableau de bord d'accueil pour offrir un accès visuel facile aux fonctionnalités de Joomla comme alternative à l'utilisation des menus de l'administrateur. Certaines des icônes rapides obtiennent des informations supplémentaires après l'affichage initial. Les plugins sont utilisés pour obtenir ces informations supplémentaires. Par exemple, voici le panneau de vérification des mises à jour montrant que deux mises à jour d'extensions sont disponibles.
+Les icônes rapides apparaissent dans les panneaux du tableau de bord d'accueil pour offrir un accès visuel facile aux fonctionnalités de Joomla comme alternative à l'utilisation des menus de l'administrateur. Certaines des icônes rapides obtiennent des informations supplémentaires après l'affichage initial. Les plugins sont utilisés pour obtenir ces informations supplémentaires. Par exemple, voici le panneau des notifications montrant que trois mises à jour d'extensions sont disponibles, dont deux mises à jour de sécurité.
 
 ![Panneau de vérification des mises à jour du tableau de bord d'accueil](../../../fr/images/plugins/plugin-group-quickicon/01-notifications-module.png)
 
@@ -18,6 +18,8 @@ Si vous regardez attentivement le chargement ou le rechargement de la page, vous
 ### Icône Rapide - Notification des Mises à Jour des Extensions Joomla!
 
 Vérifie les mises à jour de vos extensions tierces installées et vous en informe lorsque vous visitez la page du tableau de bord d'accueil.
+
+À partir de Joomla 5.4.9 et 6.2, la notification nomme aussi chaque extension qui a une mise à jour de sécurité.
 
 - **Groupe** Le groupe de ce plugin (cette valeur est comparée avec le groupe utilisé dans les modules d'icônes rapides pour injecter des icônes).
 

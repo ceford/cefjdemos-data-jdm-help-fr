@@ -54,6 +54,12 @@ La partie gauche de chaque icône renvoie à la liste des éléments. La partie 
 - **Configuration globale**
   La page de configuration globale contient des paramètres qui affectent l'ensemble du site Joomla. Cela fait de la configuration globale l'une des zones les plus importantes du backend Joomla. De nombreuses options peuvent y être modifiées, y compris, mais sans s'y limiter, le fuseau horaire, la langue, la configuration du serveur, les paramètres de session et les métadonnées.
 
+#### Panneau des notifications
+
+Indique si quelque chose demande votre attention, comme des mises à jour, des substitutions modifiées ou des demandes urgentes de confidentialité. Le vert signifie que tout va bien. L'orange ou le rouge signifie que vous devriez vérifier : sélectionnez la notification pour aller à la bonne page.
+
+La notification des extensions est rouge lorsqu'il y a des mises à jour. À partir de Joomla 5.4.9 et 6.2, elle nomme aussi chaque extension qui a une mise à jour de sécurité. Installez d'abord ces mises à jour.
+
 ## Conseils
 
 Accès depuis d'autres pages : sélectionnez le logo Joomla.
