@@ -31,6 +31,17 @@ Certains éléments de cette page sont couverts dans des articles d'aide distinc
 
 ![Liste des mises à jour des extensions](../../../fr/images/extensions/extensions-update/01-update-list.png)
 
+## Mises à jour de sécurité
+
+À partir de Joomla 5.4.9 et 6.2, une étiquette sous le nom indique qu'une mise à jour corrige un problème de sécurité, et la gravité de ce problème :
+
+- **Critical** (critique) ou **High** (élevé) : une étiquette rouge. Installez la mise à jour dès que possible.
+- **Medium** (moyen) ou **Bas** : une étiquette orange.
+
+L'étiquette indique le problème le plus grave corrigé depuis la version que vous avez installée. Il peut s'agir d'un problème corrigé dans une version antérieure à celle maintenant disponible.
+
+C'est le développeur de l'extension qui fournit cette information. Une mise à jour sans étiquette peut aussi corriger un problème de sécurité.
+
 ## Conseils
 
 - Seules les extensions qui supportent le système de mise à jour Joomla! seront listées dans cet écran. Si vous utilisez des extensions qui ne supportent pas le système de mise à jour ou si vous n'êtes pas sûr, consultez le site web du développeur de l'extension.
